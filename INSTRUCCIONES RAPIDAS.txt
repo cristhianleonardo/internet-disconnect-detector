@@ -1,0 +1,42 @@
+📡 MONITOR DE WIFI - INSTRUCCIONES RÁPIDAS
+==============================================
+
+🚀 USO INMEDIATO:
+1. Doble clic en "Monitor WiFi HISTORIAL AVANZADO.exe"
+2. Clic en "▶️ Iniciar Monitoreo"
+3. ¡Listo! Ya está funcionando
+
+🎯 CARACTERÍSTICAS:
+✅ Historial con colores y tiempo
+✅ Alertas con sonidos y ventanas
+✅ Estadísticas en tiempo real
+✅ Sin necesidad de Python
+
+🔧 CONTROLES:
+▶️ Iniciar/⏹️ Detener Monitoreo
+🔔 Alertas ON/OFF
+🗑️ Limpiar Historial
+
+🚨 CUANDO SE DESCONECTA:
+- 🔊 3 pitidos sonoros
+- 🚨 Ventana roja emergente
+- 📢 Notificación del sistema
+- 📋 Registro en historial
+
+📊 INFORMACIÓN MOSTRADA:
+- Hora exacta de desconexión/reconexión
+- Duración de cada desconexión
+- Número total de desconexiones
+- Tiempo acumulado sin conexión
+
+📝 LOGS:
+- Se guarda en "wifi_monitor.log"
+- Formato: [fecha hora] evento
+
+⚠️ NOTAS:
+- Verifica cada 2 segundos
+- Funciona sin conexión a Internet (para detectar)
+- Se puede cerrar normalmente
+- Archivos de build son solo para compilación
+
+¡Disfruta tu monitor de WiFi profesional! 🎉
